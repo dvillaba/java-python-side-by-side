@@ -1,0 +1,19 @@
+# Java
+target/
+*.class
+.classpath
+.project
+.settings/
+.factorypath
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Editors and OS
+.idea/
+*.iml
+.DS_Store
